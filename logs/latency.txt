@@ -1,0 +1,43 @@
+GPU runs: 100% of the model on GPU
+  Short question, run 1: 0.85 s, 119.7 tokens/s
+  Short question, run 2: 0.83 s, 124.0 tokens/s
+  Short question, run 3: 0.80 s, 128.2 tokens/s
+  Short question, run 4: 0.79 s, 129.2 tokens/s
+  Short question, run 5: 0.80 s, 129.0 tokens/s
+  Agent system prompt, run 1: 0.91 s, 126.2 tokens/s
+  Agent system prompt, run 2: 1.00 s, 118.9 tokens/s
+  Agent system prompt, run 3: 0.97 s, 124.7 tokens/s
+  Agent system prompt, run 4: 1.00 s, 119.8 tokens/s
+  Agent system prompt, run 5: 0.97 s, 125.5 tokens/s
+  System prompt + long history, run 1: 6.65 s, 118.8 tokens/s
+  System prompt + long history, run 2: 1.36 s, 114.5 tokens/s
+  System prompt + long history, run 3: 1.36 s, 114.6 tokens/s
+  System prompt + long history, run 4: 1.36 s, 114.8 tokens/s
+  System prompt + long history, run 5: 1.43 s, 110.7 tokens/s
+CPU runs: 0% of the model on GPU
+  Short question, run 1: 5.82 s, 18.0 tokens/s
+  Short question, run 2: 5.49 s, 19.1 tokens/s
+  Short question, run 3: 5.60 s, 18.7 tokens/s
+  Short question, run 4: 5.86 s, 17.9 tokens/s
+  Short question, run 5: 6.38 s, 16.5 tokens/s
+  Agent system prompt, run 1: 10.99 s, 17.0 tokens/s
+  Agent system prompt, run 2: 11.05 s, 16.7 tokens/s
+  Agent system prompt, run 3: 10.79 s, 17.2 tokens/s
+  Agent system prompt, run 4: 11.64 s, 16.1 tokens/s
+  Agent system prompt, run 5: 11.24 s, 16.4 tokens/s
+  System prompt + long history, run 1: 23.61 s, 12.9 tokens/s
+  System prompt + long history, run 2: 21.86 s, 14.9 tokens/s
+  System prompt + long history, run 3: 21.17 s, 15.0 tokens/s
+  System prompt + long history, run 4: 20.74 s, 15.4 tokens/s
+  System prompt + long history, run 5: 21.06 s, 14.9 tokens/s
+
+| Device | Prompt | Prompt tokens | Latency mean (s) | Latency std (s) | Tokens per second |
+| --- | --- | --- | --- | --- | --- |
+| GPU | Short question | 42 | 0.82 | 0.02 | 126.0 |
+| GPU | Agent system prompt | 489 | 0.97 | 0.04 | 123.0 |
+| GPU | System prompt + long history | 1769 | 2.43 | 2.36 | 114.7 |
+| CPU | Short question | 42 | 5.83 | 0.34 | 18.1 |
+| CPU | Agent system prompt | 489 | 11.14 | 0.32 | 16.7 |
+| CPU | System prompt + long history | 1769 | 21.69 | 1.15 | 14.6 |
+
+Saved to latency_results.md
